@@ -4,7 +4,7 @@ This is an ongoing effort to map out user stories for whatever this Twitter-cent
 
 As someone interested in grappling with movement history, I want a tool that lets me browse through it comfortably while maintaining a sense of perspective so that I can understand this history in its proper context.
 
-- As a user with documentation to contribute, I would like to be able to import documents in order to collect pieces of movement history that I have recorded. [Importation functionality|Importation-functionality]
+- As a user with documentation to contribute, I would like to be able to import documents in order to collect pieces of movement history that I have recorded. [[Importation functionality|Importation-functionality]]
 
 - As a user who wants to understand the most important moments, I would like to be able to group documents by the event they are related to so that I can browse through the most important moments. (Event/Happening/etc functionality)
 
