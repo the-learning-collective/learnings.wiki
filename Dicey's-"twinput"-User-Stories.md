@@ -1,6 +1,6 @@
 This is an ongoing effort to map out user stories for whatever this Twitter-centric moment management software is that I'm designing for "managing" documentation of the OWS moment.
 
-## Main story
+### Main story
 
 As someone interested in grappling with movement history, I want a tool that lets me browse through it comfortably while maintaining a sense of perspective so that I can understand this history in its proper context.
 
@@ -15,10 +15,10 @@ As someone interested in grappling with movement history, I want a tool that let
 - As a user who wants the app to behave like the movement, I would like the app to facilitate collective self-determination so that movement's principles inform their engagement with other users within this app. (Democracy functionality) 
 
 
-## Old stories below...
+### Old stories below...
 
 
-# Participants in OWS
+#### Participants in OWS
 
 As a participant in documenting a movement moment, I want a webapp that collects mine and others' documentation so that our work remains useful as a historic record despite having long passed through everyone's social media timeline.
 
@@ -28,11 +28,11 @@ As a participant in the movement, I want this webapp to operate according to pri
 
 As a participant in the movement, I want this webapp to help me understand its trajectory better so that my participation in it can be more informed and thus more equitably empowered (assuming the movement is ongoing).
 
-# Researchers
+#### Researchers
 
 As a researcher, I want this webapp to assist me in interpreting the contents of this historical record so that I may gain and explore insights into the role of whatever I am researching vis a vis this movement.
 
-# A general interested audience
+#### A general interested audience
 
 As any interested party, I want this webapp to help me learn about the movement so I can better understand the movement.
 
