@@ -6,13 +6,13 @@ As someone interested in grappling with movement history, I want a tool that let
 
 - As a user with documentation to contribute, I would like to be able to import documents in order to collect pieces of movement history that I have recorded. ([[Importation functionality|Importation-functionality]])
 
-- As a user who wants to understand the most important moments, I would like to be able to group documents by the event they are related to so that I can browse through the most important moments. ([[Event/Happening/etc functionality|Happenings]])
+- As a user who wants to understand the most important moments, I would like to be able to group documents by the event they are related to so that I can browse through the most important moments. ([[Event/Happening/etc functionality|Happenings-functionality]])
 
-- As a user who wants the collection to grow beyond my own contributions, I would like to be able to collaborate with other users to import and refine documents in order for it to expand. (Collaboration functionality)
+- As a user who wants the collection to grow beyond my own contributions, I would like to be able to collaborate with other users to import and refine documents in order for it to expand. ([[Collaboration functionality|Collaboration-functionality]])
 
-- As a user who wants to view the documentation, I would like a visualization tool in order to browse and understand the documentation. (Hyperline / search / theming functionality)
+- As a user who wants to view the documentation, I would like a visualization tool in order to browse and understand the documentation. ([[Hyperline / search functionality|Hyperline]], [[Themes functionality|Themes-functionality]])
 
-- As a user who wants the app to behave like the movement, I would like the app to facilitate collective self-determination so that movement's principles inform their engagement with other users within this app. (Democracy functionality) 
+- As a user who wants the app to behave like the movement, I would like the app to facilitate collective self-determination so that movement's principles inform their engagement with other users within this app. ([[Democracy functionality|Democracy-functionality]]) 
 
 
 ### Old stories below...
