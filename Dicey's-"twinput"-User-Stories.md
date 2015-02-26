@@ -6,7 +6,7 @@ As someone interested in grappling with movement history, I want a tool that let
 
 - As a user with documentation to contribute, I would like to be able to import documents in order to collect pieces of movement history that I have recorded. ([[Importation functionality|Importation-functionality]])
 
-- As a user who wants to understand the most important moments, I would like to be able to group documents by the event they are related to so that I can browse through the most important moments. (Event/Happening/etc functionality)
+- As a user who wants to understand the most important moments, I would like to be able to group documents by the event they are related to so that I can browse through the most important moments. ([[Event/Happening/etc functionality|Happenings]])
 
 - As a user who wants the collection to grow beyond my own contributions, I would like to be able to collaborate with other users to import and refine documents in order for it to expand. (Collaboration functionality)
 
